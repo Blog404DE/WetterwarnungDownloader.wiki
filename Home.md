@@ -26,3 +26,11 @@ Bitte beachtet: es handelt sich um eine erste Vorab-Version des Scripts. Auch we
 - PHP 7.0.0 (oder neuer) inklusive ftp-, mhash, mbstring *(neu)* und zip-Modul aktiv
 - (optional) MySQL-Datenbank
 - wget
+
+## Übersicht:
+
+1. [Vorbereitung](https://github.com/Blog404DE/WetterwarnungDownloader/wiki/1.-Vorbereitung)
+2. [Konfiguration des Scripts](https://github.com/Blog404DE/WetterwarnungDownloader/wiki/2.-Konfiguration-des-Scripts)
+3. [Als Cronjob starten](https://github.com/Blog404DE/WetterwarnungDownloader/wiki/3.-Als-Cronjob-starten)
+4. [Beispielverwendung](https://github.com/Blog404DE/WetterwarnungDownloader/wiki/4.-Beispielverwendung)
+5. [Abschluss](https://github.com/Blog404DE/WetterwarnungDownloader/wiki/5.-Abschluss)
