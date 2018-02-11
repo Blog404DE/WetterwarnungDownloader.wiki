@@ -4,13 +4,13 @@
 
 2. (optional) Sofern man das Twitter Action-Modul verwenden möchte, wird automatisch eine zusätzliche externe Library für die Twitter-Unterstützung benötigt. Diese Library kann einfach über  *composer* nachgeladen können.
 
-1	Falls *composer* noch nicht auf Ihrem System installiert ist, installieren Sie es bitte gemäß der Anleitung unter https://getcomposer.org/download/. Im Anschluss können die Library automatisch geladen werden mittels:
+    Falls *composer* noch nicht auf Ihrem System installiert ist, installieren Sie es bitte gemäß der Anleitung unter https://getcomposer.org/download/. Im Anschluss können die Library automatisch geladen werden mittels:
 
-    ```sh
-    php composer.phar update --no-dev
-    ```
+        ```sh
+            php composer.phar update --no-dev
+        ```
 
-    Hinweis: Composer kann und solle (wie auch dieses Script selber) nicht mit Root-Rechten ausgeführt werden
+        Hinweis: Composer kann und solle (wie auch dieses Script selber) nicht mit Root-Rechten ausgeführt werden
 
 3. (optional) Download der aktuellsten Liste mit den Warngebieten (WarnCellID) des Deutschen Wetterdienstes
     Um die WarnCellID Liste zusammen mit der Entwickler-Dokumentation zu erhalten ist es notwendig
