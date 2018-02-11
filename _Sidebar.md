@@ -1,2 +1,2 @@
 **Homepage:**
-[NeuthardWetter.de](http://www.neuthardwetter.de/)
+* [NeuthardWetter.de](http://www.neuthardwetter.de/)
