@@ -4,7 +4,7 @@ Konfigurations-Parameter:
 
 * [Pflicht-Angaben in der Konfigurationsdatei](#pflicht-angaben-in-der-konfigurationsdatei)
 * [Konfiguration der <em>optionalen</em> Logging/Error-Reporting Funktion](#konfiguration-der-optionalen-loggingerror-reporting-funktion)
-* [_(NEU)_ Konfiguration der optionalen MySQL-Archiv Funktion](#neu-konfiguration-der-optionalen-mysql-archiv-funktion)
+* [_(NEU)_ Konfiguration der <em>optionalen</em> MySQL-Archiv Funktion](#neu-konfiguration-der-optionalen-mysql-archiv-funktion)
 * [<em>(NEU)</em> Konfiguration der <em>optionalen</em> Action -Funktion](#neu-konfiguration-der-optionalen-action--funktion)
     * [Action Modul <em>SendToTwitter</em>: Unterstützung zum senden von WetterGefahren an ein Twitter-Account](#neu-konfiguration-der-optionalen-action--funktion)
     * [Action Modul <em>SendToIFTTT</em>: Auslösen einer IFTTT-Aktion bei einer neuen WetterGefahr](#action-modul-sendtoifttt-auslösen-einer-ifttt-aktion-bei-einer-neuen-wettergefahr)
@@ -123,7 +123,7 @@ Um die Action-Unterstützung zu aktivieren, müssen Sie zuerst den nachfolgenden
 
 Um die Twitter-Unterstützung verwenden zu können, muss zuerst ein bei Twitter eine eigene sogenannte "App" angelegt werden um Zugriff auf die Twitter-API und mittels OAUTH Zugriff auf den eigenen Account zu bekommen.
 
-1. Unter [https://apps.twitter.com](https://apps.twitter.com)
+1. Unter [https://apps.twitter.com](https://apps.twitter.com) über *Sign in* mittels dem Twitter-Account anmelden, unter dem die Tweets versendet werden sollen.
 2. Über *Create New App* liegen Sie nun eine neue App an und füllen Sie das Formular wie folgt aus:
 
     ```
