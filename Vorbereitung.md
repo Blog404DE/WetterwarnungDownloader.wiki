@@ -1,5 +1,3 @@
-### Vorbereitung:
-
 1. Download des Script-Pakets [https://github.com/Blog404DE/WetterwarnungDownloader/archive/master.zip](https://github.com/Blog404DE/WetterwarnungDownloader/archive/master.zip) und entpacken der ZIP Datei mittels unzip.
 
 2. (optional) Sofern man das Twitter Action-Modul verwenden möchte, wird automatisch eine zusätzliche externe Library für die Twitter-Unterstützung benötigt. Diese Library kann einfach über  *composer* nachgeladen können.
