@@ -1,13 +1,10 @@
-[![Travis branch](https://img.shields.io/travis/Blog404DE/WetterwarnungDownloader/develop.svg?style=flat-square)](https://travis-ci.org/Blog404DE/WetterwarnungDownloader) [![GitHub release](https://img.shields.io/github/release/Blog404DE/WetterwarnungDownloader.svg?style=flat-square)](https://github.com/Blog404DE/WetterwarnungDownloader) [![GitHub (pre-)release](https://img.shields.io/github/release/Blog404DE/WetterwarnungDownloader/all.svg?style=flat-square)](https://github.com/Blog404DE/WetterwarnungDownloader) [![license](https://img.shields.io/github/license/Blog404DE/WetterwarnungDownloader.svg?style=flat-square)](https://github.com/Blog404DE/WetterwarnungDownloader)
-
-
 # Wetterwarnung Downloader Script
 
 > **Wichtiger Hinweis:**
 >
 > Aufgrund der Überarbeitung zur Version 3.0 des WetterwarnungDownloader und des deutlich gestiegenen Programmumfangs wurde es notwendig, die Konfigurationsdatei deutlich zu erweitern. Teilweise waren auch eine Änderungen an den bestehenden Konfigurationsparameter notwendig, sodass eine Rückwärts-Kompatiblität nicht durchgehend besteht.
 >
-> Daher empfehlen wir die Konfigurationsdatei nach dem Upgrade anhand der Vorlage ```config.sample.php``` entsprechend anzupassen.
+> Daher empfehlen wir die Konfigurationsdatei nach dem Upgrade anhand der Vorlage [config.sample.php](../../blob/master/config.sample.php) entsprechend anzupassen.
 
 
 ## Einleitung
