@@ -1,3 +1,3 @@
 ##### Lizenz-Information:
 
-Copyright Jens Dutzi 2015-2018 / Stand: 11.02.2018 / Dieses Werk ist lizenziert unter einer [MIT Lizenz](http://opensource.org/licenses/mit-license.php)
+Copyright Jens Dutzi 2015-2018 / Stand: 11.02.2018 / Dieses Script ist lizenziert unter einer [MIT Lizenz](http://opensource.org/licenses/mit-license.php). Die beigefügten Icons werden vom Deutschen Wetterdienst für die Verwendung im Zusammenhang mit Wetterwarnungen angeboten und unterstehen davon abweichenden [Lizenzbedingungen](https://github.com/Blog404DE/WetterwarnungDownloader/blob/master/icons/Quelle.md).
